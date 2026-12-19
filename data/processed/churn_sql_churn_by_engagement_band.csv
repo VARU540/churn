@@ -1,0 +1,5 @@
+adoption_band,customers,churn_pct
+1. Low (<40),914,45.1
+2. Medium (40-59),2347,28.1
+3. High (60-79),2163,16.8
+4. Power (80+),576,10.1

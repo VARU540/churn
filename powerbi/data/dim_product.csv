@@ -1,0 +1,9 @@
+product,type,list_price_inr,price_unit
+Basic plan,Plan,149,per seat / month
+Pro plan,Plan,299,per seat / month
+Enterprise plan,Plan,549,per seat / month
+Advanced Analytics,Add-on,1499,per account / month
+Security Suite,Add-on,999,per account / month
+Workflow Automation,Add-on,1999,per account / month
+API Access,Add-on,799,per account / month
+Priority Support,Add-on,2499,per account / month

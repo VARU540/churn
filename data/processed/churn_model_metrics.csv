@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,top_decile_lift,churners_captured_in_top_decile
+Logistic Regression,0.776,0.529,2.54,0.254
+Gradient Boosting,0.756,0.511,2.433,0.243
+Rule-of-thumb baseline,0.532,0.273,1.978,0.096

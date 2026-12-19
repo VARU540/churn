@@ -1,0 +1,260 @@
+channel,months_since_signup,cum_gross_margin_per_customer,customers_observed
+Events & Webinars,0,20950.0,605
+LinkedIn Ads,0,3399.0,1002
+Organic Search,0,7191.0,1091
+Outbound Sales,0,32656.0,790
+Paid Search,0,7489.0,1005
+Partner Channel,0,18021.0,710
+Referral,0,11933.0,797
+Events & Webinars,1,42040.0,605
+LinkedIn Ads,1,6859.0,1002
+Organic Search,1,14446.0,1091
+Outbound Sales,1,65443.0,790
+Paid Search,1,15062.0,1005
+Partner Channel,1,36104.0,710
+Referral,1,23967.0,797
+Events & Webinars,2,63232.0,605
+LinkedIn Ads,2,10382.0,1002
+Organic Search,2,21794.0,1091
+Outbound Sales,2,98399.0,790
+Paid Search,2,22696.0,1005
+Partner Channel,2,54340.0,710
+Referral,2,36117.0,797
+Events & Webinars,3,83610.0,605
+LinkedIn Ads,3,13787.0,1002
+Organic Search,3,29040.0,1091
+Outbound Sales,3,130451.0,790
+Paid Search,3,30142.0,1005
+Partner Channel,3,72037.0,710
+Referral,3,48036.0,797
+Events & Webinars,4,104967.0,582
+LinkedIn Ads,4,17352.0,956
+Organic Search,4,36519.0,1064
+Outbound Sales,4,162562.0,769
+Paid Search,4,37912.0,973
+Partner Channel,4,90319.0,687
+Referral,4,60092.0,778
+Events & Webinars,5,126549.0,568
+LinkedIn Ads,5,20777.0,922
+Organic Search,5,44504.0,1029
+Outbound Sales,5,195165.0,742
+Paid Search,5,45674.0,943
+Partner Channel,5,108660.0,667
+Referral,5,73457.0,742
+Events & Webinars,6,145373.0,548
+LinkedIn Ads,6,24162.0,896
+Organic Search,6,52480.0,997
+Outbound Sales,6,229866.0,719
+Paid Search,6,53439.0,911
+Partner Channel,6,127153.0,652
+Referral,6,86446.0,719
+Events & Webinars,7,166639.0,527
+LinkedIn Ads,7,27680.0,861
+Organic Search,7,59952.0,956
+Outbound Sales,7,263836.0,696
+Paid Search,7,61250.0,873
+Partner Channel,7,146421.0,627
+Referral,7,99372.0,699
+Events & Webinars,8,184875.0,507
+LinkedIn Ads,8,31451.0,824
+Organic Search,8,66812.0,926
+Outbound Sales,8,297859.0,673
+Paid Search,8,69621.0,839
+Partner Channel,8,165106.0,608
+Referral,8,111381.0,683
+Events & Webinars,9,208823.0,487
+LinkedIn Ads,9,35313.0,790
+Organic Search,9,73330.0,895
+Outbound Sales,9,332316.0,656
+Paid Search,9,77608.0,802
+Partner Channel,9,185749.0,579
+Referral,9,121919.0,656
+Events & Webinars,10,226634.0,469
+LinkedIn Ads,10,38946.0,757
+Organic Search,10,79787.0,864
+Outbound Sales,10,367696.0,629
+Paid Search,10,84258.0,768
+Partner Channel,10,206771.0,558
+Referral,10,133941.0,635
+Events & Webinars,11,250161.0,458
+LinkedIn Ads,11,43011.0,730
+Organic Search,11,88015.0,826
+Outbound Sales,11,399927.0,611
+Paid Search,11,92358.0,734
+Partner Channel,11,224634.0,535
+Referral,11,145828.0,610
+Events & Webinars,12,267302.0,445
+LinkedIn Ads,12,46809.0,702
+Organic Search,12,96842.0,798
+Outbound Sales,12,443697.0,578
+Paid Search,12,100853.0,707
+Partner Channel,12,243970.0,517
+Referral,12,154460.0,586
+Events & Webinars,13,287254.0,423
+LinkedIn Ads,13,49675.0,679
+Organic Search,13,104787.0,771
+Outbound Sales,13,480125.0,553
+Paid Search,13,109433.0,686
+Partner Channel,13,261461.0,490
+Referral,13,160854.0,562
+Events & Webinars,14,307055.0,409
+LinkedIn Ads,14,52420.0,644
+Organic Search,14,110438.0,738
+Outbound Sales,14,516423.0,538
+Paid Search,14,115498.0,659
+Partner Channel,14,272343.0,476
+Referral,14,168325.0,542
+Events & Webinars,15,337364.0,389
+LinkedIn Ads,15,55906.0,608
+Organic Search,15,119600.0,712
+Outbound Sales,15,542434.0,519
+Paid Search,15,120573.0,636
+Partner Channel,15,291597.0,457
+Referral,15,179521.0,521
+Events & Webinars,16,363783.0,372
+LinkedIn Ads,16,57057.0,582
+Organic Search,16,126297.0,681
+Outbound Sales,16,575562.0,494
+Paid Search,16,129232.0,608
+Partner Channel,16,309316.0,439
+Referral,16,186894.0,503
+Events & Webinars,17,377435.0,358
+LinkedIn Ads,17,58083.0,555
+Organic Search,17,134516.0,647
+Outbound Sales,17,600262.0,465
+Paid Search,17,136189.0,573
+Partner Channel,17,336438.0,421
+Referral,17,195776.0,484
+Events & Webinars,18,392333.0,345
+LinkedIn Ads,18,60977.0,528
+Organic Search,18,144309.0,607
+Outbound Sales,18,638498.0,439
+Paid Search,18,142663.0,552
+Partner Channel,18,354099.0,408
+Referral,18,200293.0,458
+Events & Webinars,19,420401.0,332
+LinkedIn Ads,19,65791.0,500
+Organic Search,19,149405.0,592
+Outbound Sales,19,661820.0,415
+Paid Search,19,150324.0,534
+Partner Channel,19,360578.0,385
+Referral,19,209312.0,433
+Events & Webinars,20,445651.0,317
+LinkedIn Ads,20,68472.0,477
+Organic Search,20,156694.0,560
+Outbound Sales,20,696699.0,394
+Paid Search,20,161398.0,511
+Partner Channel,20,383504.0,362
+Referral,20,214089.0,411
+Events & Webinars,21,459552.0,303
+LinkedIn Ads,21,71907.0,456
+Organic Search,21,162090.0,533
+Outbound Sales,21,729895.0,375
+Paid Search,21,170580.0,490
+Partner Channel,21,399551.0,344
+Referral,21,220437.0,396
+Events & Webinars,22,490027.0,286
+LinkedIn Ads,22,75001.0,437
+Organic Search,22,171705.0,505
+Outbound Sales,22,749622.0,355
+Paid Search,22,174870.0,465
+Partner Channel,22,422751.0,326
+Referral,22,224227.0,375
+Events & Webinars,23,516333.0,273
+LinkedIn Ads,23,78700.0,415
+Organic Search,23,181153.0,490
+Outbound Sales,23,784089.0,336
+Paid Search,23,184190.0,442
+Partner Channel,23,452556.0,309
+Referral,23,232482.0,357
+Events & Webinars,24,530402.0,262
+LinkedIn Ads,24,82951.0,389
+Organic Search,24,191800.0,468
+Outbound Sales,24,813323.0,320
+Paid Search,24,186536.0,426
+Partner Channel,24,469882.0,293
+Referral,24,248045.0,338
+Events & Webinars,25,529753.0,247
+LinkedIn Ads,25,88153.0,370
+Organic Search,25,191151.0,443
+Outbound Sales,25,852524.0,299
+Paid Search,25,196381.0,406
+Partner Channel,25,492745.0,279
+Referral,25,257336.0,321
+Events & Webinars,26,560448.0,232
+LinkedIn Ads,26,92921.0,349
+Organic Search,26,202698.0,422
+Outbound Sales,26,900021.0,282
+Paid Search,26,206795.0,385
+Partner Channel,26,501350.0,260
+Referral,26,273260.0,306
+Events & Webinars,27,568703.0,212
+LinkedIn Ads,27,85832.0,327
+Organic Search,27,210779.0,401
+Outbound Sales,27,929018.0,262
+Paid Search,27,205774.0,365
+Partner Channel,27,525236.0,248
+Referral,27,272904.0,286
+Events & Webinars,28,573677.0,196
+LinkedIn Ads,28,89009.0,310
+Organic Search,28,214574.0,378
+Outbound Sales,28,949972.0,247
+Paid Search,28,214071.0,334
+Partner Channel,28,535941.0,233
+Referral,28,270912.0,263
+Events & Webinars,29,593465.0,182
+LinkedIn Ads,29,91802.0,290
+Organic Search,29,216666.0,364
+Outbound Sales,29,983656.0,229
+Paid Search,29,228084.0,306
+Partner Channel,29,566346.0,217
+Referral,29,282984.0,249
+Events & Webinars,30,616068.0,174
+LinkedIn Ads,30,95909.0,275
+Organic Search,30,213822.0,332
+Outbound Sales,30,996642.0,218
+Paid Search,30,234072.0,291
+Partner Channel,30,587621.0,204
+Referral,30,289833.0,232
+Events & Webinars,31,640025.0,165
+LinkedIn Ads,31,97578.0,257
+Organic Search,31,187827.0,312
+Outbound Sales,31,1032971.0,195
+Paid Search,31,248606.0,275
+Partner Channel,31,630892.0,192
+Referral,31,297090.0,218
+Events & Webinars,32,643487.0,153
+LinkedIn Ads,32,100920.0,235
+Organic Search,32,195680.0,288
+Outbound Sales,32,1084287.0,178
+Paid Search,32,259161.0,259
+Partner Channel,32,654456.0,177
+Referral,32,317580.0,202
+Events & Webinars,33,678429.0,142
+LinkedIn Ads,33,107582.0,213
+Organic Search,33,208694.0,265
+Outbound Sales,33,1117177.0,159
+Paid Search,33,254885.0,235
+Partner Channel,33,667303.0,162
+Referral,33,331110.0,190
+Events & Webinars,34,744437.0,129
+LinkedIn Ads,34,110905.0,202
+Organic Search,34,215165.0,242
+Outbound Sales,34,1159159.0,146
+Paid Search,34,263183.0,217
+Partner Channel,34,697463.0,148
+Referral,34,323083.0,175
+Events & Webinars,35,723106.0,116
+LinkedIn Ads,35,107103.0,187
+Organic Search,35,222057.0,225
+Outbound Sales,35,1157536.0,137
+Paid Search,35,254031.0,202
+Partner Channel,35,740507.0,134
+Referral,35,329058.0,165
+Events & Webinars,36,726182.0,102
+LinkedIn Ads,36,101863.0,162
+Organic Search,36,233331.0,205
+Outbound Sales,36,1192766.0,127
+Paid Search,36,256610.0,185
+Partner Channel,36,754483.0,117
+Referral,36,351867.0,152

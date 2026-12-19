@@ -1,0 +1,16 @@
+plan,product,attach_rate_pct
+Basic,API Access,23.9
+Basic,Security Suite,22.9
+Basic,Priority Support,21.8
+Basic,Workflow Automation,20.9
+Basic,Advanced Analytics,20.4
+Enterprise,Advanced Analytics,46.0
+Enterprise,Priority Support,45.0
+Enterprise,API Access,44.4
+Enterprise,Workflow Automation,43.9
+Enterprise,Security Suite,42.8
+Pro,API Access,33.5
+Pro,Security Suite,32.9
+Pro,Priority Support,32.6
+Pro,Advanced Analytics,30.1
+Pro,Workflow Automation,28.0

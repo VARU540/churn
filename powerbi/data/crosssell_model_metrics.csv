@@ -1,0 +1,6 @@
+product,attach_rate_pct,roc_auc,top_decile_lift
+Advanced Analytics,28.9,0.75,2.32
+Security Suite,30.6,0.685,2.15
+Workflow Automation,27.9,0.743,2.46
+API Access,31.5,0.745,2.3
+Priority Support,30.4,0.669,1.91

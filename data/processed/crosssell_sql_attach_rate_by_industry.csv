@@ -1,0 +1,36 @@
+industry,product,attach_rate_pct
+BFSI,Security Suite,39.2
+BFSI,Priority Support,36.0
+BFSI,Advanced Analytics,28.6
+BFSI,Workflow Automation,26.9
+BFSI,API Access,25.7
+Education,Advanced Analytics,28.3
+Education,Workflow Automation,26.7
+Education,API Access,26.7
+Education,Priority Support,26.0
+Education,Security Suite,25.6
+Healthcare,Priority Support,39.9
+Healthcare,Security Suite,39.0
+Healthcare,API Access,31.3
+Healthcare,Workflow Automation,29.7
+Healthcare,Advanced Analytics,25.4
+IT / SaaS,API Access,42.7
+IT / SaaS,Priority Support,29.6
+IT / SaaS,Advanced Analytics,28.8
+IT / SaaS,Workflow Automation,27.7
+IT / SaaS,Security Suite,26.4
+Logistics,Advanced Analytics,31.2
+Logistics,Security Suite,30.0
+Logistics,Workflow Automation,29.1
+Logistics,API Access,28.4
+Logistics,Priority Support,24.9
+Manufacturing,Advanced Analytics,30.7
+Manufacturing,API Access,27.8
+Manufacturing,Security Suite,27.5
+Manufacturing,Workflow Automation,26.7
+Manufacturing,Priority Support,26.1
+Retail / E-commerce,Advanced Analytics,29.3
+Retail / E-commerce,Workflow Automation,29.1
+Retail / E-commerce,Priority Support,28.3
+Retail / E-commerce,API Access,28.1
+Retail / E-commerce,Security Suite,27.9

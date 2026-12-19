@@ -1,0 +1,12 @@
+{
+  "accounts_contacted": 200,
+  "arr_at_risk_in_list_inr": 36577583.0,
+  "expected_arr_saved_inr": 9144395.75,
+  "campaign_cost_inr": 1000000.0,
+  "assumed_save_rate": 0.25,
+  "assumed_cost_per_account_inr": 5000,
+  "best_model": "Logistic Regression",
+  "total_active_arr_inr": 1194347028.0,
+  "high_risk_accounts": 451,
+  "high_risk_arr_inr": 28029768.0
+}

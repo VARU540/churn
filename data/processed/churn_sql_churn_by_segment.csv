@@ -1,0 +1,9 @@
+company_size,plan,customers,churn_pct,avg_mrr
+Enterprise,Enterprise,414,7.2,117659.0
+Enterprise,Pro,165,10.3,68513.0
+Mid-Market,Basic,260,22.7,10449.0
+Mid-Market,Enterprise,438,9.4,33831.0
+Mid-Market,Pro,1071,16.0,19575.0
+SMB,Basic,2173,36.6,3275.0
+SMB,Enterprise,190,13.7,9102.0
+SMB,Pro,1289,27.5,5468.0

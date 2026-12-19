@@ -1,0 +1,22 @@
+channel,company_size,customers,arpa,monthly_churn_pct
+Events & Webinars,Enterprise,93,104995.0,0.33
+Events & Webinars,Mid-Market,308,20864.0,0.55
+Events & Webinars,SMB,204,3583.0,1.74
+LinkedIn Ads,Enterprise,3,122565.0,0.0
+LinkedIn Ads,Mid-Market,77,20943.0,0.64
+LinkedIn Ads,SMB,922,3518.0,2.43
+Organic Search,Enterprise,33,114080.0,0.53
+Organic Search,Mid-Market,202,21467.0,0.98
+Organic Search,SMB,856,3457.0,2.01
+Outbound Sales,Enterprise,279,98017.0,0.47
+Outbound Sales,Mid-Market,354,17768.0,0.79
+Outbound Sales,SMB,157,3118.0,1.8
+Paid Search,Enterprise,19,107828.0,0.25
+Paid Search,Mid-Market,288,21182.0,1.1
+Paid Search,SMB,698,3503.0,1.99
+Partner Channel,Enterprise,99,101315.0,0.3
+Partner Channel,Mid-Market,290,20915.0,0.87
+Partner Channel,SMB,321,3440.0,1.36
+Referral,Enterprise,53,107660.0,0.19
+Referral,Mid-Market,250,22138.0,0.67
+Referral,SMB,494,3584.0,1.5
