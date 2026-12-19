@@ -1,0 +1,59 @@
+// =====================================================================
+// CloudNest Revenue & Growth dashboard - DAX measures
+// Tables: dim_customer, fact_revenue, fact_marketing, fact_addon, nbo, dim_date, dim_channel
+// Create a "_Measures" table (Enter Data -> blank) and paste these in.
+// =====================================================================
+
+// ---------- Core ----------
+Customers            = COUNTROWS ( dim_customer )
+Active Customers     = CALCULATE ( [Customers], dim_customer[status] = "Active" )
+Churned Customers    = CALCULATE ( [Customers], dim_customer[status] = "Churned" )
+Logo Churn %         = DIVIDE ( [Churned Customers], [Customers] )
+MRR                  = CALCULATE ( SUM ( dim_customer[current_mrr] ), dim_customer[status] = "Active" )
+ARR                  = [MRR] * 12
+ARR (Cr)             = DIVIDE ( [ARR], 10000000 )
+
+// ---------- Project 1: Churn ----------
+Monthly Churn %      = DIVIDE ( [Churned Customers], SUM ( dim_customer[tenure_months] ) )
+ARR at Risk (Model)  = SUM ( dim_customer[arr_at_risk_inr] )
+High-Risk Accounts   = CALCULATE ( [Active Customers], dim_customer[risk_tier] = "High" )
+High-Risk ARR        = CALCULATE ( [ARR], dim_customer[risk_tier] = "High" )
+Expected ARR Saved   = [ARR at Risk (Model)] * 0.25      // assumption: 25% save rate (use a What-If parameter)
+
+// ---------- Project 2: CLV vs CAC ----------
+Marketing Spend      = SUM ( fact_marketing[spend_inr] )
+New Customers (Mkt)  = SUM ( fact_marketing[new_customers] )
+CAC                  = DIVIDE ( [Marketing Spend], [New Customers (Mkt)] )
+ARPA                 = DIVIDE ( SUM ( fact_revenue[total_mrr] ), COUNTROWS ( fact_revenue ) )
+Gross Margin %       = 0.78
+Expected Lifetime (m)= MIN ( DIVIDE ( 1, [Monthly Churn %] ), 60 )
+CLV                  = [ARPA] * [Gross Margin %] * [Expected Lifetime (m)]
+LTV:CAC              = DIVIDE ( [CLV], [CAC] )
+CAC Payback (m)      = DIVIDE ( [CAC], [ARPA] * [Gross Margin %] )
+LTV:CAC Status       = IF ( [LTV:CAC] >= 3, "Healthy", IF ( [LTV:CAC] >= 1, "Weak", "Burning cash" ) )
+Spend Share %        = DIVIDE ( [Marketing Spend], CALCULATE ( [Marketing Spend], ALL ( dim_channel ) ) )
+Revenue Share %      = DIVIDE ( SUM ( fact_revenue[total_mrr] ),
+                          CALCULATE ( SUM ( fact_revenue[total_mrr] ), ALL ( dim_customer[acquisition_channel] ) ) )
+
+// ---------- Project 3: Discount leakage ----------
+List ARR             = CALCULATE ( SUM ( dim_customer[list_mrr] ), dim_customer[status] = "Active" ) * 12
+Net ARR Billed       = CALCULATE ( SUM ( dim_customer[subscription_mrr] ), dim_customer[status] = "Active" ) * 12
+Price Realisation %  = DIVIDE ( [Net ARR Billed], [List ARR] )
+Avg Discount %       = AVERAGEX ( FILTER ( dim_customer, dim_customer[status] = "Active" ), dim_customer[discount_pct] ) / 100
+Policy Cap %         = 15
+Leakage ARR          = SUMX ( FILTER ( dim_customer, dim_customer[status] = "Active" && dim_customer[discount_pct] > [Policy Cap %] ),
+                         ( dim_customer[discount_pct] - [Policy Cap %] ) / 100 * dim_customer[list_mrr] ) * 12
+Leakage % of List    = DIVIDE ( [Leakage ARR], [List ARR] )
+Accounts Above Policy= CALCULATE ( [Active Customers], dim_customer[discount_pct] > [Policy Cap %] )
+
+// ---------- Project 4: Cross-sell ----------
+Attach Rate %        = DIVIDE ( DISTINCTCOUNT ( fact_addon[customer_id] ), [Customers] )
+Add-ons per Customer = DIVIDE ( COUNTROWS ( fact_addon ), [Customers] )
+NBO Expected Value   = SUM ( nbo[expected_annual_value_inr] )
+NBO Accounts         = DISTINCTCOUNT ( nbo[customer_id] )
+Sales-Ready Accounts = CALCULATE ( [NBO Accounts], nbo[play] = "Sales-ready: pitch now" )
+
+// ---------- Calculated tables ----------
+dim_date    = ADDCOLUMNS ( CALENDAR ( DATE ( 2023, 1, 1 ), DATE ( 2026, 12, 31 ) ),
+                  "Year", YEAR ( [Date] ), "Month", FORMAT ( [Date], "MMM yyyy" ), "MonthNo", FORMAT ( [Date], "yyyyMM" ) )
+dim_channel = DISTINCT ( fact_marketing[channel] )

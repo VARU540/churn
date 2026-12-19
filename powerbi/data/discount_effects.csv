@@ -1,0 +1,5 @@
+outcome,term,effect_pct,p_value,significant
+Churn (odds change per +1pt discount),Discount 0-15%,-2.8068,0.0081,Yes
+Deal size / seats (change per +1pt discount),Discount 0-15%,1.2739,0.0,Yes
+Churn (odds change per +1pt discount),Each point ABOVE 15%,0.344,0.7771,No
+Deal size / seats (change per +1pt discount),Each point ABOVE 15%,0.0466,0.7039,No
